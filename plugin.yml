@@ -1,0 +1,5 @@
+name: BlueIceFreeze
+version: 1.0.0
+main: pl.blueice.BlueIceFreeze
+api-version: '26.3'
+description: Blue ice zamienia sąsiednią wodę w lód.

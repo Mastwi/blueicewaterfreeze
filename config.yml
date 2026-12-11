@@ -1,0 +1,3 @@
+# true  = zamarzają tylko źródła wody (pełne bloki)
+# false = zamarza też płynąca woda dotykająca blue ice
+only-source: true
